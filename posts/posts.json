@@ -1,5 +1,12 @@
 [
   {
+    "slug": "cuteTerm",
+    "title": "cuteTerm",
+    "date": "Dec 4, 2026",
+    "desc": "A Modern, Beautiful & Developer-Friendly Terminal for Windows",
+    "tags": ["cuteTerm", "windows", "tool"]
+  },
+  {
     "slug": "web2exe",
     "title": "Convert Web Apps to Windows Desktop Apps",
     "date": "Nov 11, 2026",
