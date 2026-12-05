@@ -156,7 +156,7 @@ Made with ❤️ by Qwen in Myanmar 🇲🇲
 
 ---
 
-## [🔗 Download cuteTerm v1.3.5](https://github.com/tsanaung/cuteTerm/releases/tag/v1.3.5)
+## [🔗 Download cuteTerm v1.3.5](https://github.com/tsanaung/cuteTerm/releases/download/v1.3.5/cuteTerm_Setup_v1.3.5.exe)
 
 [Release](https://github.com/tsanaung/cuteTerm/releases/) အသစ်ကို အခုပဲ Download ရယူပြီး အသုံးပြုကြည့်နိုင်ပါပြီ။
 
