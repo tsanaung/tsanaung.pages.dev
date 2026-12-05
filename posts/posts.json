@@ -1,10 +1,17 @@
 [
   {
+    "slug": "cuteTerm135",
+    "title": "cuteTerm – Integration Release",
+    "date": "Dec 4, 2026",
+    "desc": "A Modern, Beautiful & Developer-Friendly Terminal for Windows",
+    "tags": ["cuteTerm", "windows", "tool", "update", "release"]
+  },
+  {
     "slug": "cuteTerm",
     "title": "cuteTerm",
     "date": "Dec 4, 2026",
     "desc": "A Modern, Beautiful & Developer-Friendly Terminal for Windows",
-    "tags": ["cuteTerm", "windows", "tool"]
+    "tags": ["cuteTerm", "windows", "tool", "release"]
   },
   {
     "slug": "web2exe",
